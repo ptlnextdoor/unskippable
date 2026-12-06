@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Topoff demo deck</title>
+<link rel="stylesheet" href="../../../tools/deck.css">
+<style>
+/* One accent: the sodium amber of city lights seen from orbit. */
+:root { --bg:#06070a; --ink:#f2f0eb; --mute:#a19d95; --acc:#ffa62b; --rule:rgba(242,240,235,.24);
+        --paper:#e9ecef; --paper-ink:#0e1013; --paper-mute:#5b6068; --paper-acc:#c86a00; --paper-rule:rgba(14,16,19,.2); }
+.botshade { position:absolute; left:0; right:0; bottom:0; height:520px; background:linear-gradient(0deg, rgba(4,5,8,.95) 0%, rgba(4,5,8,.8) 45%, rgba(4,5,8,0) 100%); }
+.topshade { position:absolute; left:0; right:0; top:0; height:520px; background:linear-gradient(180deg, rgba(4,5,8,.9) 0%, rgba(4,5,8,.6) 50%, rgba(4,5,8,0) 100%); }
+.tl { position:absolute; left:96px; right:96px; top:560px; height:1px; background:var(--paper-rule); }
+.tl i { position:absolute; top:-9px; width:19px; height:19px; border-radius:50%; background:var(--paper-ink); }
+.tl i.now { background:var(--paper-acc); }
+.step { position:absolute; top:610px; width:400px; }
+.step .d3 { font-size:54px; }
+table.tests { border-collapse:collapse; width:1728px; font-size:28px; line-height:1.38; }
+table.tests th { text-align:left; font-weight:500; font-size:19px; color:var(--mute); padding:0 32px 16px 0; border-bottom:1px solid var(--rule); }
+table.tests td { padding:30px 32px 32px 0; border-bottom:1px solid var(--rule); vertical-align:top; width:640px; }
+table.tests td:first-child { font-family:'Inter Tight'; font-weight:500; font-size:44px; line-height:1.05; letter-spacing:-0.025em; color:var(--acc); width:448px; }
+table.tests td:last-child { color:var(--mute); }
+</style></head>
+<body>
+
+<!-- ACT 1: STOP THE SCROLL. One image, one line. -->
+<section class="s">
+  <img class="fill" src="img/launch.jpg" style="left:0;top:0;width:1920px;height:1080px" alt="">
+  <div class="botshade"></div>
+  <div class="ab mark" data-t style="right:96px;top:84px">Topoff</div>
+  <h1 class="ab d2" data-t style="left:96px;top:690px;width:1500px">Most satellites retire with a working body and an empty tank.</h1>
+  <div class="foot">
+    <p class="cap" data-t>Falcon 9 with Blue Ghost Mission 1, January 2025. NASA photo.</p>
+    <p class="cap" data-t>Topoff is a fictional company</p>
+  </div>
+</section>
+
+<section class="s">
+  <img class="fill" src="img/night.jpg" style="left:0;top:0;width:1920px;height:1080px" alt="">
+  <div class="topshade"></div>
+  <h1 class="ab d1" data-t style="left:96px;top:96px;width:1300px">We refill them <span class="acc">in orbit.</span></h1>
+  <div class="foot">
+    <p class="cap" data-t>A coastline at night from the International Space Station, Expedition 35. NASA photo.</p>
+    <p class="cap" data-t>Plan, not yet flown</p>
+  </div>
+</section>
+
+<!-- ACT 2: SET THE HOOK. The insight, the number, the proof image. -->
+<section class="s">
+  <img class="fill" src="img/spacewalk.jpg" style="left:0;top:0;width:1920px;height:1080px" alt="">
+  <div class="botshade"></div>
+  <h2 class="ab d2" data-t style="left:96px;top:560px;width:1100px">Fuel is the one part that runs out on a schedule.</h2>
+  <p class="ab lead" data-t style="left:96px;top:870px;width:1100px">When the propellant is gone, the satellite cannot hold its orbit, so it is retired.</p>
+  <div class="foot">
+    <p class="cap" data-t>Spacewalk during Expedition 16. NASA photo.</p>
+    <p class="cap" data-t>General fact, no figure claimed</p>
+  </div>
+</section>
+
+<section class="s paper">
+  <p class="ab num acc" data-t style="left:80px;top:150px">+5 yrs</p>
+  <h2 class="ab d2" data-t style="left:96px;top:520px;width:1200px">of service from one refill<br>of a mid&#8209;size satellite.</h2>
+  <div class="foot">
+    <p class="cap" data-t>Target from a fictional design study. Not measured.</p>
+    <p class="cap" data-t>Target</p>
+  </div>
+</section>
+
+<section class="s">
+  <img class="fill" src="img/eva.jpg" style="left:0;top:0;width:1920px;height:1080px" alt="">
+  <div class="botshade"></div>
+  <h2 class="ab d2" data-t style="left:96px;top:690px;width:1200px">No spacewalk. A robot arm docks, fills and leaves.</h2>
+  <div class="foot">
+    <p class="cap" data-t>Truss work during STS-116. The job we want a robot to take over. NASA photo.</p>
+    <p class="cap" data-t>Concept</p>
+  </div>
+</section>
+
+<!-- ACT 3: KEEP MOMENTUM. One idea per slide, risks as tests, plan, ask. -->
+<section class="s">
+  <h2 class="ab d2" data-t style="left:96px;top:96px;width:1500px">Three tests stand between the prototype and a first refill.</h2>
+  <table class="tests ab" style="left:96px;top:420px">
+    <tr><th data-t>Test</th><th data-t>Pass means</th><th data-t>Where it runs</th></tr>
+    <tr><td data-t>Dock</td><td data-t>The arm grips a tumbling target in 9 of 10 tries.</td><td data-t>Air-bearing table, on the ground</td></tr>
+    <tr><td data-t>Transfer</td><td data-t>Fluid moves through the valve with no leak at the seal.</td><td data-t>Vacuum chamber</td></tr>
+    <tr><td data-t>Leave</td><td data-t>The arm lets go without pushing the client off its orbit.</td><td data-t>Air-bearing table</td></tr>
+  </table>
+  <div class="foot">
+    <p class="cap" data-t>Pass marks are targets for a fictional program.</p>
+    <p class="cap" data-t>Targets</p>
+  </div>
+</section>
+
+<section class="s paper">
+  <h2 class="ab d2" data-t style="left:96px;top:96px;width:1500px">Ground first, orbit last.</h2>
+  <div class="tl"><i style="left:0"></i><i class="now" style="left:432px"></i><i style="left:864px"></i><i style="left:1296px"></i></div>
+  <div class="step" style="left:96px"><p class="d3" data-t>2026</p><p class="body" data-t>Dock and leave on the air table.</p></div>
+  <div class="step" style="left:528px"><p class="d3 acc" data-t>2027</p><p class="body" data-t>Fluid transfer in vacuum.</p></div>
+  <div class="step" style="left:960px"><p class="d3" data-t>2028</p><p class="body" data-t>Docking test on a rideshare flight.</p></div>
+  <div class="step" style="left:1392px"><p class="d3" data-t>2029</p><p class="body" data-t>First paid refill.</p></div>
+  <div class="foot">
+    <p class="cap" data-t>Plan for a fictional company.</p>
+    <p class="cap" data-t>Plan</p>
+  </div>
+</section>
+
+<section class="s">
+  <img class="fill" src="img/truss.jpg" style="left:960px;top:0;width:960px;height:1080px" alt="">
+  <p class="ab num acc" data-t style="left:80px;top:150px;font-size:260px">$2.4M</p>
+  <h2 class="ab d3" data-t style="left:96px;top:450px;width:780px">to fly the docking<br>test in 2028.</h2>
+  <p class="ab lead mute" data-t style="left:96px;top:640px;width:760px">Two engineers, one air table, one rideshare slot.</p>
+  <div class="foot" style="right:1056px">
+    <p class="cap" data-t>Fictional ask, made for a demo.</p>
+  </div>
+</section>
+
+</body></html>

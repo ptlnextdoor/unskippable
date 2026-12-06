@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+LAUNCH_POST.md
+*.pptx
+**/src/img/
+docs/readme/slides/
+docs/readme/*.pdf
+*_contact.png
+slides/

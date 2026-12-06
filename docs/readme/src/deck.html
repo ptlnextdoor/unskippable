@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>README images</title>
+<link rel="stylesheet" href="../../../tools/deck.css">
+<style>
+:root { --bg:#06070a; --ink:#f2f0eb; --mute:#a19d95; --acc:#ffa62b; --rule:rgba(242,240,235,.24);
+        --paper:#e9ecef; --paper-ink:#0e1013; --paper-mute:#5b6068; --paper-acc:#c86a00; --paper-rule:rgba(14,16,19,.2); }
+.topshade { position:absolute; left:0; right:0; top:0; height:620px; background:linear-gradient(180deg, rgba(4,5,8,.92) 0%, rgba(4,5,8,.65) 55%, rgba(4,5,8,0) 100%); }
+.act { position:absolute; top:330px; width:544px; }
+.act img { display:block; width:544px; height:306px; object-fit:cover; margin-bottom:28px; outline:1px solid var(--paper-rule); }
+.act .d3 { font-size:52px; margin-bottom:10px; }
+
+/* The "before": every tell on the slop list, on purpose. */
+.slop { background:linear-gradient(135deg,#4f46e5,#9333ea 55%,#db2777) !important; color:#fff; text-align:center; font-family:Arial, sans-serif; }
+.slop .eye { position:absolute; left:0; right:0; top:110px; font-size:22px; letter-spacing:.3em; font-weight:700; opacity:.8; }
+.slop h1 { position:absolute; left:0; right:0; top:160px; font-size:76px; font-weight:800; }
+.slop h1 em { font-style:italic; color:#fde68a; }
+.slop .sub { position:absolute; left:260px; right:260px; top:280px; font-size:30px; opacity:.9; }
+.slop .cards { position:absolute; left:160px; right:160px; top:430px; display:flex; gap:48px; }
+.slop .card { flex:1; background:rgba(255,255,255,.14); border:1px solid rgba(255,255,255,.3); border-radius:28px; padding:40px 32px; box-shadow:0 20px 60px rgba(0,0,0,.25); }
+.slop .card .n { font-size:20px; font-weight:700; opacity:.7; }
+.slop .card .i { font-size:72px; margin:10px 0; }
+.slop .card h3 { font-size:36px; font-weight:700; margin-bottom:12px; }
+.slop .card p { font-size:24px; opacity:.85; }
+</style></head>
+<body>
+
+<!-- 1. Hero -->
+<section class="s">
+  <img class="fill" src="../../../examples/topoff/src/img/night.jpg" style="left:0;top:0;width:1920px;height:1080px" alt="">
+  <div class="topshade"></div>
+  <div class="ab" style="left:0;right:0;bottom:0;height:200px;background:linear-gradient(0deg, rgba(4,5,8,.9), rgba(4,5,8,0))"></div>
+  <h1 class="ab d1" data-t style="left:96px;top:96px;width:1500px;font-size:168px">unskippable</h1>
+  <p class="ab d3" data-t style="left:96px;top:300px;width:1700px">An agent skill for pitch decks people <span class="acc">read to the end.</span></p>
+  <div class="foot">
+    <p class="cap" data-t>Night coastline from the International Space Station. NASA photo, public domain.</p>
+    <p class="cap" data-t>Claude Code, Codex, any skills folder</p>
+  </div>
+</section>
+
+<!-- 2. Before: the AI default -->
+<section class="s slop">
+  <p class="eye">✨ THE PROBLEM ✨</p>
+  <h1>🚀 Revolutionizing <em>Satellite</em> Refueling</h1>
+  <p class="sub">Leveraging cutting-edge AI-powered robotics to unlock the future of sustainable space infrastructure</p>
+  <div class="cards">
+    <div class="card"><p class="n">01</p><p class="i">⛽</p><h3>Seamless Refueling</h3><p>Innovative solutions for next-gen satellites</p></div>
+    <div class="card"><p class="n">02</p><p class="i">🤖</p><h3>Smart Robotics</h3><p>AI-driven precision at every step of the journey</p></div>
+    <div class="card"><p class="n">03</p><p class="i">🌍</p><h3>Global Impact</h3><p>Empowering a greener, more connected tomorrow</p></div>
+  </div>
+</section>
+
+<!-- 3. The three acts -->
+<section class="s paper">
+  <h2 class="ab d2" data-t style="left:96px;top:96px;width:1600px">Three acts. Not the standard slide order.</h2>
+  <div class="act" style="left:96px">
+    <img src="../../../examples/topoff/slides/01.png" alt="">
+    <p class="d3" data-t>Stop the scroll</p>
+    <p class="body" data-t>Slides 1 and 2. One real image, one line. No logo slide, no agenda.</p>
+  </div>
+  <div class="act" style="left:688px">
+    <img src="../../../examples/topoff/slides/04.png" alt="">
+    <p class="d3 acc" data-t>Set the hook</p>
+    <p class="body" data-t>Slides 3 to 5. The story, the surprise, one giant number with a source.</p>
+  </div>
+  <div class="act" style="left:1280px">
+    <img src="../../../examples/topoff/slides/06.png" alt="">
+    <p class="d3" data-t>Keep momentum</p>
+    <p class="body" data-t>One idea per slide. Risks as tests you control. Then the ask.</p>
+  </div>
+  <div class="foot">
+    <p class="cap" data-t>Slides from the demo deck in examples/topoff. Topoff is a fictional company.</p>
+  </div>
+</section>
+
+</body></html>

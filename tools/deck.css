@@ -1,0 +1,55 @@
+/* Shared deck base. Each deck sets --bg, --ink, --mute, --acc, --rule, --paper, --paper-ink, --paper-mute, --paper-acc, --paper-rule. */
+@font-face { font-family: 'Inter Tight'; src: url(../fonts/InterTight.ttf); font-weight: 100 900; }
+@font-face { font-family: 'Inter'; src: url(../fonts/Inter-400.ttf); font-weight: 400; }
+@font-face { font-family: 'Inter'; src: url(../fonts/Inter-500.ttf); font-weight: 500; }
+@font-face { font-family: 'Inter'; src: url(../fonts/Inter-600.ttf); font-weight: 600; }
+@page { size: 1920px 1080px; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #000; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+section.s {
+  position: relative; width: 1920px; height: 1080px; overflow: hidden;
+  break-after: page; page-break-after: always;
+  background: var(--bg); color: var(--ink);
+  font-family: 'Inter', sans-serif; font-size: 30px; line-height: 1.4;
+  text-rendering: geometricPrecision; -webkit-font-smoothing: antialiased; font-feature-settings: 'ss01', 'cv11';
+}
+section.s.paper { background: var(--paper); color: var(--paper-ink); }
+section.s img.fill { position: absolute; display: block; object-fit: cover; }
+p, h1, h2, h3 { margin: 0; font-weight: inherit; }
+.ab { position: absolute; }
+
+/* type scale: display headlines in Inter Tight, tight tracking; body in Inter */
+.d1 { font-family: 'Inter Tight'; font-weight: 500; font-size: 132px; line-height: .94; letter-spacing: -0.045em; }
+.d2 { font-family: 'Inter Tight'; font-weight: 500; font-size: 96px; line-height: .98; letter-spacing: -0.04em; }
+.d3 { font-family: 'Inter Tight'; font-weight: 500; font-size: 64px; line-height: 1.04; letter-spacing: -0.03em; }
+.num { font-family: 'Inter Tight'; font-weight: 500; font-size: 340px; line-height: .8; letter-spacing: -0.06em; }
+.lead { font-size: 34px; line-height: 1.38; letter-spacing: -0.005em; }
+.body { font-size: 28px; line-height: 1.45; }
+.cap { font-size: 19px; line-height: 1.4; letter-spacing: .005em; color: var(--mute); }
+.paper .cap { color: var(--paper-mute); }
+.mute { color: var(--mute); }
+.paper .mute { color: var(--paper-mute); }
+.acc { color: var(--acc); }
+.paper .acc { color: var(--paper-acc); }
+.mark { font-family: 'Inter Tight'; font-weight: 600; font-size: 30px; letter-spacing: -0.02em; }
+
+/* the bottom rule + caption row, KMC style: one line of plain facts, no labels */
+.foot { position: absolute; left: 96px; right: 96px; bottom: 44px; display: flex; justify-content: space-between;
+        gap: 48px; border-top: 1px solid var(--rule); padding-top: 14px; }
+.paper .foot { border-top-color: var(--paper-rule); }
+.foot > * { max-width: 62%; }
+.foot > *:last-child { text-align: right; }
+
+/* hairline list, not cards */
+.rows { border-top: 1px solid var(--rule); }
+.paper .rows { border-top-color: var(--paper-rule); }
+.rows > div { border-bottom: 1px solid var(--rule); padding: 26px 0 28px; display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: baseline; }
+.paper .rows > div { border-bottom-color: var(--paper-rule); }
+.rows .k { font-family: 'Inter Tight'; font-weight: 500; font-size: 40px; letter-spacing: -0.02em; }
+
+.qr { display: block; width: 100%; height: auto; }
+
+/* caption set on a photo: plain fact, light text over a short dark fade */
+.phcap { position: absolute; display: flex; align-items: flex-end; padding: 0 32px 22px; height: 150px;
+         background: linear-gradient(0deg, rgba(0,0,0,.72), rgba(0,0,0,0)); }
+.phcap p { font-size: 19px; line-height: 1.4; color: #f3f1ec; }
